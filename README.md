@@ -11,12 +11,16 @@ User authentication and secure login
 Search and filter logs by severity, timestamp, and source
 MySQL database integration for persistent storage
 RESTful API built with Flask
+
+
 🛠️ Tech Stack
 Backend: Python, Flask
 Search Engine: Elasticsearch
 Visualization: Kibana
 Database: MySQL
 Language: Python
+
+
 📌 Use Cases
 IT Infrastructure Monitoring
 Application Log Management
